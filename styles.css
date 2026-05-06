@@ -86,9 +86,43 @@ section {
   color: #fff;
 }
 
-.brand-badge {
+.lang-switch {
   display: inline-flex;
+  gap: 0.4rem;
+  padding: 0.28rem;
+  margin-bottom: 0.95rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.lang-link {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.35rem 0.62rem;
+  border-radius: 999px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.lang-link:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.lang-link-active {
+  background: rgba(255, 255, 255, 0.92);
+  color: #2f251f;
+}
+
+.brand-badge {
+  display: flex;
   align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  width: fit-content;
   margin-bottom: 1rem;
   padding: 0.45rem 0.7rem;
   border-radius: 999px;

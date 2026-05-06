@@ -56,4 +56,15 @@ test.describe("SPF product landing page", () => {
       page.locator("[data-testid='whatsapp-floating']"),
     ).toBeVisible();
   });
+
+  test("switches from Russian page to English page", async ({ page }) => {
+    await page.goto("/index.html");
+
+    await page.getByRole("link", { name: /^EN$/ }).click();
+
+    await expect(page).toHaveURL(/\/en\.html$/);
+    await expect(
+      page.getByRole("heading", { name: /premium skin protection for every day/i }),
+    ).toBeVisible();
+  });
 });
